@@ -38,6 +38,7 @@ import selectedGlobalTimeConfigReducer from "./selectedGlobalTimeConfig";
 import selectedRelatedTableLayerReducer from "./selectedRelatedTableLayer";
 import selectedDynamicIndicatorLayerReducer from "./selectedDynamicIndicatorLayer";
 import selectionStateReducer from "./selectionState";
+import h3ResolutionReducer from "./h3Resolution";
 
 const rootReducer = combineReducers({
   // Just dashboard data without adding anything in there
@@ -64,6 +65,7 @@ const rootReducer = combineReducers({
   selectedRelatedTableLayer: selectedRelatedTableLayerReducer,
   selectedDynamicIndicatorLayer: selectedDynamicIndicatorLayerReducer,
   selectionState: selectionStateReducer,
+  h3Resolution: h3ResolutionReducer,
 
   // Composite indicator layer
   compositeIndicatorLayer: compositeIndicatorLayerReducer,
